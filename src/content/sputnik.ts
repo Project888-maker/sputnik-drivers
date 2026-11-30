@@ -10,9 +10,9 @@ export const SPUTNIK = {
   areas: ["NW1", "W2", "Central London"],
   headline: "Same patch. Every day.",
   intro:
-    "Regular multi-drop routes in NW1 and W2, Central London. 150 to 200 parcels a day at £1 each, six days a week. The route doesn't move: learn it once, run it well, and it keeps paying.",
+    "Regular multi-drop routes in NW1 and W2, Central London. 150 to 200 parcels a day at £1.50 each, six days a week. The route doesn't move: learn it once, run it well, and it keeps paying.",
   offer: [
-    { title: "£1 per parcel", text: "150 to 200 parcels a day for the right driver." },
+    { title: "£1.50 per parcel", text: "150 to 200 parcels a day for the right driver." },
     { title: "Fixed routes", text: "NW1 and W2, Central London. Same streets, week after week." },
     { title: "Six days a week", text: "Consistent, local, ongoing work. No thin days without explanation." },
     { title: "No depot politics", text: "No being shuffled around to cover gaps that aren't yours to fill." },
@@ -56,18 +56,18 @@ export const searchUrl = (q: string) => `https://www.facebook.com/search/groups/
 export const STARTER_ADS = [
   {
     title: "Short and direct",
-    body: "🚐 Experienced multi-drop driver wanted: NW1 & W2, Central London\n\n💷 £1 per parcel\n📦 150 to 200 parcels a day\n📅 6 days a week, fixed routes\n\nOwn van, van insurance and GIT needed. 2 to 3+ years with DPD, Amazon, Yodel, DHL or similar.\n\nApply in 1 minute 👉 {link}",
+    body: "🚐 Experienced multi-drop driver wanted: NW1 & W2, Central London\n\n💷 £1.50 per parcel\n📦 150 to 200 parcels a day\n📅 6 days a week, fixed routes\n\nOwn van, van insurance and GIT needed. 2 to 3+ years with DPD, Amazon, Yodel, DHL or similar.\n\nApply in 1 minute 👉 {link}",
   },
   {
     title: "Same patch",
-    body: "Tired of different postcodes every week and rates that change without warning? 🤔\n\nSputnik Delivery Ltd has a fixed route in NW1 & W2, Central London. 150 to 200 parcels a day at £1 each, six days a week. Learn it once, run it well.\n\nExperienced drivers with their own van only. Apply here: {link}",
+    body: "Tired of different postcodes every week and rates that change without warning? 🤔\n\nSputnik Delivery Ltd has a fixed route in NW1 & W2, Central London. 150 to 200 parcels a day at £1.50 each, six days a week. Learn it once, run it well.\n\nExperienced drivers with their own van only. Apply here: {link}",
   },
   {
     title: "One position open",
-    body: "📦 One position open: Central London (NW1 & W2)\n\nRegular multi-drop route, £1 per parcel, 150 to 200 a day, 6 days a week.\n\nYou'll need: own van, van insurance, Goods in Transit cover, UK licence, right to work and 2 to 3+ years of multi-drop experience.\n\nDetails and sign-up 👉 {link}",
+    body: "📦 One position open: Central London (NW1 & W2)\n\nRegular multi-drop route, £1.50 per parcel, 150 to 200 a day, 6 days a week.\n\nYou'll need: own van, van insurance, Goods in Transit cover, UK licence, right to work and 2 to 3+ years of multi-drop experience.\n\nDetails and sign-up 👉 {link}",
   },
   {
     title: "Community angle",
-    body: "Hi all 👋 Gasan here from Sputnik Delivery Ltd.\n\nWe're looking for an experienced multi-drop driver with their own van for a regular route in NW1 & W2, Central London. £1 per parcel, 150 to 200 a day, six days a week.\n\nIf that's you, or someone you know, apply here: {link}\n\nHappy to answer questions in the comments.",
+    body: "Hi all 👋 Gasan here from Sputnik Delivery Ltd.\n\nWe're looking for an experienced multi-drop driver with their own van for a regular route in NW1 & W2, Central London. £1.50 per parcel, 150 to 200 a day, six days a week.\n\nIf that's you, or someone you know, apply here: {link}\n\nHappy to answer questions in the comments.",
   },
 ];
