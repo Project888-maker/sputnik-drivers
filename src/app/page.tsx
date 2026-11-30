@@ -7,12 +7,12 @@ import { SPUTNIK } from "@/content/sputnik";
 
 export const metadata: Metadata = {
   title: { absolute: "Drivers wanted · Sputnik Delivery Ltd" },
-  description: "Experienced multi-drop driver wanted for fixed routes in NW1 & W2, Central London. £1 per parcel, 150 to 200 a day, 6 days a week. Apply in one minute.",
+  description: "Experienced multi-drop driver wanted for fixed routes in NW1 & W2, Central London. £1.50 per parcel, 150 to 200 a day, 6 days a week. Apply in one minute.",
   openGraph: {
     type: "website",
     siteName: SPUTNIK.company,
     title: "Multi-drop driver wanted: NW1 & W2 · Sputnik Delivery Ltd",
-    description: "£1 per parcel, 150 to 200 a day, 6 days a week, fixed routes. Own van needed. Apply in one minute.",
+    description: "£1.50 per parcel, 150 to 200 a day, 6 days a week, fixed routes. Own van needed. Apply in one minute.",
     images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "A delivery van on a London street" }],
   },
   twitter: { card: "summary_large_image", images: ["/og.jpg"] },
